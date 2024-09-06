@@ -18,4 +18,4 @@ Welcome to the verbose-hello-world wiki!
 
 
 
-[Vieeo Contents](Video Contents)
+[Video Contents](VideoContents)
