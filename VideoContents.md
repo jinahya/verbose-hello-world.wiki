@@ -4,7 +4,8 @@
    1. Selecting JDK
 1. 살펴보기
 1. `hello-world-api`
-   1. 
+   1. TBD
+   1. TBD
 1. `hello-world-lib`
 1. `hello-world-app`
 1. `hello-world.srv`
