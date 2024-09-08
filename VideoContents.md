@@ -4,12 +4,4 @@
    1. Selecting JDK
    1. Build
 1. [살펴보기](https://youtu.be/stbW-Go8A9k)
-1. `hello-world-api`
-   1. `interface HelloWorld`
-      1. `BYTES`
-      1. `set(array, index)`
-      1. `set(array)`
-   1. `class HelloWorldFlow`
-1. `hello-world-lib`
-1. `hello-world-app`
-1. `hello-world.srv`
+1. [`hello-world-api`/`HelloWorld#set(array)`](https://youtu.be/Cw9gM7eBGho)
