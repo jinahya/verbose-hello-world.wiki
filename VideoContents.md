@@ -1,4 +1,4 @@
-1. 준비하기
+1. [준비하기](https://youtu.be/dMP0p1wqGn8)
    1. Fork or clone the repository
    1. Open with IntelliJ IDEA
    1. Selecting JDK
