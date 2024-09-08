@@ -13,13 +13,13 @@
 
 ### [9.3. Field (Constant) Declarations](https://docs.oracle.com/javase/specs/jls/se21/html/jls-9.html#jls-9.3)
 
-> Every field declaration in the body of an interface declaration is implicitly `public`, `static`, and `final`. It is permitted to redundantly specify any or all of these modifiers for such fields.
+> <ins>Every field declaration in the body of an interface declaration is implicitly `public`, `static`, and `final`</ins>. It is permitted to <ins>redundantly</ins> specify any or all of these modifiers for such fields.
 
 ### [9.4. Method Declarations](https://docs.oracle.com/javase/specs/jls/se21/html/jls-9.html#jls-9.4)
 
-> A method in the body of an interface declaration may be declared `public` or `private` ([§6.6](https://docs.oracle.com/javase/specs/jls/se21/html/jls-6.html#jls-6.6)). If no access modifier is given, the method is implicitly `public`. It is permitted, but discouraged as a matter of style, to redundantly specify the `public` modifier for a method declaration in an interface declaration.
+> A method in the body of an interface declaration may be declared `public` or `private` ([§6.6](https://docs.oracle.com/javase/specs/jls/se21/html/jls-6.html#jls-6.6)). <ins>If no access modifier is given, the method is implicitly `public`</ins>. It is permitted, but <ins>discouraged</ins> as a matter of style, to <ins>redundantly</ins> specify the `public` modifier for a method declaration in an interface declaration.
 
-> An interface method lacking a `private`, `default`, or `static` modifier is implicitly `abstract`. Its body is represented by a semicolon, not a block. It is permitted, but discouraged as a matter of style, to redundantly specify the `abstract` modifier for such a method declaration.
+> <ins>An interface method lacking a `private`, `default`, or `static` modifier is implicitly `abstract`</ins>. Its body is represented by a semicolon, not a block. It is permitted, but <ins>discouraged</ins> as a matter of style, to <ins>redundantly</ins> specify the `abstract` modifier for such a method declaration.
 
 ## [10. Arrays](https://docs.oracle.com/javase/specs/jls/se21/html/jls-10.html)
 ## [11. Exceptions](https://docs.oracle.com/javase/specs/jls/se21/html/jls-11.html)
