@@ -11,6 +11,10 @@
 
 ## [9. Interfaces](https://docs.oracle.com/javase/specs/jls/se21/html/jls-9.html)
 
+### [9.3. Field (Constant) Declarations](https://docs.oracle.com/javase/specs/jls/se21/html/jls-9.html#jls-9.3)
+
+> Every field declaration in the body of an interface declaration is implicitly `public`, `static`, and `final`. It is permitted to redundantly specify any or all of these modifiers for such fields.
+
 ### [9.4. Method Declarations](https://docs.oracle.com/javase/specs/jls/se21/html/jls-9.html#jls-9.4)
 
 > A method in the body of an interface declaration may be declared `public` or `private` ([§6.6](https://docs.oracle.com/javase/specs/jls/se21/html/jls-6.html#jls-6.6)). If no access modifier is given, the method is implicitly `public`. It is permitted, but discouraged as a matter of style, to redundantly specify the `public` modifier for a method declaration in an interface declaration.
